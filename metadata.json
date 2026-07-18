@@ -1,0 +1,6 @@
+{
+  "name": "BetScope Pro",
+  "description": "Plateforme d'analyses et de pronostics footballistiques de classe mondiale alimentée par l'intelligence artificielle Gemini (Espace VIP Intelligent avec analyse automatique de liens).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
